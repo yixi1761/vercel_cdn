@@ -1,0 +1,17 @@
+{
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "https://www.venuslight.site/$1"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {"key": "Cache-Control", "value": "public, max-age=86400, s-maxage=31536000"},
+        {"key": "X-Forwarded-Host", "value": ":host"}
+      ]
+    }
+  ]
+}
